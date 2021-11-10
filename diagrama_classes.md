@@ -1,3 +1,3 @@
 # Diagrama de Classes
 
-[[imagens/diagrama-classes.png]]
+![Diagrama de Classes](imagens/diagrama-classes.png)
