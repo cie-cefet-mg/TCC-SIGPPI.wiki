@@ -1,3 +1,3 @@
 # Diagrama de Implantação
 
-<img src="imgagens/diagrama_implantacao1.png">
+<img src="imagens/diagrama_implantacao1.png">
