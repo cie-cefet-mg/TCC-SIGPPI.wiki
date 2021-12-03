@@ -1,0 +1,1 @@
+<img src="imagens/diagrama_sequencia.png">
