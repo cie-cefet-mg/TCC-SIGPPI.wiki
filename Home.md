@@ -7,4 +7,5 @@ O sistema web tem como finalidade principal simplificar a manutenção de Propri
 ## Documentação do projeto
 
 [[Diagrama de Classes|diagrama_classes]]  
-[[Diagrama de Sequência|Diagrama de Sequências]]
+[[Diagrama de Sequência|diagrama_sequencia]]
+[[Diagrama de Implantação|diagrama_implantacao]]
