@@ -8,7 +8,7 @@ O sistema web tem como finalidade principal simplificar a manutenção de Propri
 
 ## Configurações para utilização
 Nessa seção você encontra informações sobre como efetuar as configurações iniciais na sua máquina de modo a executar o sistema.
-<details><summary>Visualizar Instruções</summary>  
+<details><summary>Clique Aqui Para Visualizar as Instruções</summary>  
 
 ### Clonando o repositório
 Inicialmente, conforme o esperado, deve-se clonar o repositório correspondente ao sistema em desenvolvimento. Para tanto, pode-se utilizar o recurso "clone or download zip" do github. Outra ferramenta útil caso você tenha acesso à edição é o gitkraken. 
