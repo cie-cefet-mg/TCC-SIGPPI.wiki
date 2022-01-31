@@ -51,6 +51,9 @@ python3 manage.py createsuperuser
 ```
 </details>
 
+## Informações Gerais
+O software aqui em apresentação foi desenvolvido como Trabalho de Conclusão de Curso (TCC) de alunos do curso de Informática do CEFET-MG como uma das suas atividades de encerramento de curso na instituição no ano de 2021. O grupo é composto pelos estudantes: Isaac Portela, Izabela Andrade, Marcela Silvério, Mateus Leal, Mayara Mendes e Tássyla Lima; sobre orientação dos Professores Daniel H. Dalip e André R. Cruz.
+
 ## Tecnologias Utilizadas
 <div>
   <img height="70" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
