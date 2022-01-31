@@ -1,1 +1,1 @@
-<img width="100" height="100" src="imagens/logo_sigppi.png"/>
+<img align="center" width="100" height="100" src="imagens/logo_sigppi.png"/>
