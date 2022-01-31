@@ -62,7 +62,7 @@ python3 manage.py createsuperuser
 </div>
 
 ## Documentação do projeto
-
-[[Diagrama de Classes|diagrama_classes]]  
-[[Diagrama de Sequência|diagrama_sequencia]]  
-[[Diagrama de Implantação|diagrama_implantacao]]
+Abaixo estão disponíveis documentos utilizados como base na elaboração do sistema, sua organização e funcionalidades.
+* [[Diagrama de Classes|diagrama_classes]]  
+* [[Diagrama de Sequência|diagrama_sequencia]]  
+* [[Diagrama de Implantação|diagrama_implantacao]]
