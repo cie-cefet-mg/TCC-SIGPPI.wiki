@@ -1,4 +1,4 @@
-<img src="imagens/capa3.png"/>  
+<img src="imagens/capa4.png"/>  
 
 # Bem vindo ao Projeto SIGPPI!
 ## Descrição
