@@ -52,7 +52,14 @@ python3 manage.py createsuperuser
 </details>
 
 ## Tecnologias Utilizadas
-<i class="devicon-django-plain"></i>
+<div>
+  <img height="70" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+  <img height="70" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg"  />
+  <img height="70" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"  />
+  <img height="70" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"  />
+  <img height="70" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"   />
+  <img height="90" width="100" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-original.svg" />
+</div>
 
 ## Documentação do projeto
 
